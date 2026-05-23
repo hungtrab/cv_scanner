@@ -1,0 +1,38 @@
+Job Title: AI Engineer
+
+Location: Ho Chi Minh City / Hybrid
+Employment Type: Full-time
+
+Job Summary:
+We are looking for an AI Engineer to design, build, and deploy AI-powered products and internal tools. You will work closely with product, engineering, and business teams to develop machine learning and LLM-based solutions that improve automation, user experience, and decision-making.
+
+Key Responsibilities:
+- Build and maintain AI/ML models for real-world business use cases
+- Develop applications powered by LLMs, including prompt design, RAG pipelines, and agent workflows
+- Integrate AI services into backend systems and user-facing products
+- Prepare, clean, and evaluate datasets for training and inference
+- Optimize model performance, latency, and cost in production
+- Monitor, debug, and improve AI system quality over time
+- Collaborate with cross-functional teams to turn business problems into technical AI solutions
+
+Requirements:
+- 2+ years of experience in software engineering, machine learning, or AI product development
+- Strong programming skills in Python
+- Experience with machine learning frameworks such as PyTorch, TensorFlow, or scikit-learn
+- Experience working with LLM APIs or open-source models
+- Familiarity with vector databases, embeddings, RAG, and prompt engineering
+- Experience building and deploying backend services or APIs
+- Understanding of model evaluation, experimentation, and production monitoring
+- Good problem-solving and communication skills
+
+Preferred Qualifications:
+- Experience with FastAPI, Docker, Kubernetes, or cloud platforms such as AWS/GCP/Azure
+- Experience with LangChain, LlamaIndex, or similar AI orchestration frameworks
+- Knowledge of MLOps, CI/CD, and observability for AI systems
+- Experience fine-tuning models or working with open-source LLM deployment
+
+Benefits:
+- Competitive salary and performance review
+- Opportunity to work on cutting-edge AI products
+- Flexible working environment
+- Learning budget and career growth opportunities

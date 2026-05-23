@@ -1,0 +1,42 @@
+JD tham khảo cho vị trí AI Engineer tại FPT Smart Cloud (FCI)
+Nguồn tham khảo: https://www.topcv.vn/viec-lam/ai-engineer/1273663.html
+Truy cập nguồn ngày: 2026-05-22
+
+Job Title: AI Engineer
+Company: FPT Smart Cloud (FCI)
+Location: Ha Noi
+Employment Type: Full-time
+Experience Required: From 1 year
+
+Job Summary:
+FPT Smart Cloud (FCI) is looking for an AI Engineer to work on conversational AI products and AI-powered communication experiences. The role collaborates closely with AI builders, developers, designers, and domain specialists to design user journeys, improve chatbot experiences, and help deploy AI solutions across multiple platforms.
+
+Key Responsibilities:
+- Work with cross-functional teams such as AI builders, CX designers, developers, and domain experts to clarify user needs and business goals.
+- Design chat flows, conversation structures, and end-to-end user journeys for AI-powered chat interfaces.
+- Conduct user research and usability testing to collect feedback and refine AI interaction quality.
+- Follow new trends in conversational AI and evaluate how new capabilities can be integrated into current systems.
+- Coordinate with developers to deploy conversational AI solutions on web, mobile, and voice-enabled platforms.
+- Ensure privacy and security considerations are addressed when handling user data and releasing AI systems.
+
+Requirements:
+- Bachelor’s or Master’s degree in Information Technology, Human-Computer Interaction, or a related field.
+- Understanding of natural language processing, machine learning, and artificial intelligence fundamentals.
+- Ability to use at least one programming language such as Python, Java, or JavaScript is a plus.
+- Experience with conversational AI platforms or tools such as Dialogflow, FPT AI, or Rasa is preferred.
+- Understanding of chatbot concepts including intents, entities, chat flow design, and conversation management is an advantage.
+- Strong analytical and problem-solving skills for evaluating and improving AI communication performance.
+- Good communication and collaboration skills to work effectively with cross-functional teams and stakeholders.
+
+Benefits:
+- Flexible compensation based on capability and mutual agreement.
+- Opportunity to work in a strategic AI domain heavily invested in by FPT.
+- Exposure to the broader AI market context in Vietnam and Asia.
+- Career growth path toward delivery leadership roles.
+- FPT Premium Care and internal learning/certification support.
+
+Working Hours:
+Monday to Friday, 08:30-17:30
+
+Office:
+Floor 7, Tower C, FPT Tower, 10 Pham Van Bach, Cau Giay, Ha Noi
